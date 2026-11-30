@@ -68,7 +68,7 @@ einfach mit Enter – weil der Text in Backticks steht.`,
   24: {
     titel: "Merry Christmas Mausi 🎄",
     text: `Unser zweites Weihnachten ^zusammen^!!!
-    Ich hoffe dir gefällt was Santa gebracht hat :) (Emmi ist Santa, also nachfragen xD)
+    Ich hoffe dir gefällt was Santa gebracht hat :) (Emmi ist Santa, also nachfragen xD (25.))
     Happy to do Christmas & New Years again with you xoxo
 
 Frohe Weihnachten, meine Mausi!`,
