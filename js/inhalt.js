@@ -17,32 +17,32 @@
 
 const EINSTELLUNGEN = {
   // Wie sie oben auf der Seite angesprochen wird
-  empfaengerin: "Schatz",
+  empfaengerin: "Mausi",
 
   // Dein Name für den Gruß unten
-  absender: "Dein Liebster",
+  absender: "Macker",
 
   // Das Jahr des Kalenders (Türchen öffnen sich ab dem 1.12. dieses Jahres)
   jahr: 2026,
 
   // Kleiner Text unter der Überschrift
-  untertitel: "24 kleine Türchen voller Liebe – eins für jeden Tag bis Weihnachten",
+  untertitel: "24 kleine Türchen voller Liebe für meine Prinzessin - eine kleine Notiz für jeden Tag.",
 };
 
 const TUERCHEN = {
-  1:  { titel: "Tag 1", text: "Hier kommt dein Text für den 1. Dezember hin." },
-  2:  { titel: "Tag 2", text: "Hier kommt dein Text für den 2. Dezember hin." },
-  3:  { titel: "Tag 3", text: "Hier kommt dein Text für den 3. Dezember hin." },
-  4:  { titel: "Tag 4", text: "Hier kommt dein Text für den 4. Dezember hin." },
-  5:  { titel: "Tag 5", text: "Hier kommt dein Text für den 5. Dezember hin." },
-  6:  { titel: "Nikolaus 🎅", text: "Hier kommt dein Text für den 6. Dezember hin." },
-  7:  { titel: "Tag 7", text: "Hier kommt dein Text für den 7. Dezember hin." },
-  8:  { titel: "Tag 8", text: "Hier kommt dein Text für den 8. Dezember hin." },
-  9:  { titel: "Tag 9", text: "Hier kommt dein Text für den 9. Dezember hin." },
-  10: { titel: "Tag 10", text: "Hier kommt dein Text für den 10. Dezember hin." },
-  11: { titel: "Tag 11", text: "Hier kommt dein Text für den 11. Dezember hin." },
+  1:  { titel: "Tag 1", text: "Heute startest du mit etwas das den Christmasspirit einbringt." }, //Christbaumkugel
+  2:  { titel: "Tag 2", text: "Heute eine kleine Lektüre xoxo." }, //buch softcover
+  3:  { titel: "Tag 3", text: "Für schlechte Zeiten." }, // Was süßes - Haribo
+  4:  { titel: "Tag 4", text: "Ein kleiner Energizer für deinen nächsten Lauf" }, //Ein kleiner Energizer für deinen nächsten Lauf
+  5:  { titel: "Tag 5", text: "Heute etwas, was genau so wie Döner - 'Schöner' macht." }, //DOONails
+  6:  { titel: "Nikolaus 🎅", text: "Ein kleines Schleifchen, dass dich und deinen SCHMUCK begleitet." }, //Schmuckteller
+  7:  { titel: "Tag 7", text: "Heute etwas für dein schönes Haar." }, //Knekki
+  8:  { titel: "Tag 8", text: "Bisschen Entspannung und Pflege schadet nie." }, //Gesichtsmaske 1
+  9:  { titel: "Tag 9", text: "nom nom." }, //Snack Haferdings
+  10: { titel: "Tag 10", text: "Mein Bambi." }, //SEIFE
+  11: { titel: "Tag 11", text: "Ein Glück konnte ich den anderen nicht finden." }, //Koro Riegel
 
-  // 💍 JAHRESTAG – dieses Türchen ist besonders hervorgehoben
+  // 💍 JAHRESTAG – dieses Türchen ist besonders hervorgehoben //maybe SUDOKU + DATE!!!!
   12: {
     titel: "Happy Jahrestag 💕",
     text: `Hier kommt dein Text zum Jahrestag hin.
@@ -52,24 +52,26 @@ einfach mit Enter – weil der Text in Backticks steht.`,
     // bild: "bilder/jahrestag.jpg",
   },
 
-  13: { titel: "Tag 13", text: "Hier kommt dein Text für den 13. Dezember hin." },
-  14: { titel: "Tag 14", text: "Hier kommt dein Text für den 14. Dezember hin." },
-  15: { titel: "Tag 15", text: "Hier kommt dein Text für den 15. Dezember hin." },
-  16: { titel: "Tag 16", text: "Hier kommt dein Text für den 16. Dezember hin." },
-  17: { titel: "Tag 17", text: "Hier kommt dein Text für den 17. Dezember hin." },
-  18: { titel: "Tag 18", text: "Hier kommt dein Text für den 18. Dezember hin." },
-  19: { titel: "Tag 19", text: "Hier kommt dein Text für den 19. Dezember hin." },
-  20: { titel: "Tag 20", text: "Hier kommt dein Text für den 20. Dezember hin." },
-  21: { titel: "Tag 21", text: "Hier kommt dein Text für den 21. Dezember hin." },
-  22: { titel: "Tag 22", text: "Hier kommt dein Text für den 22. Dezember hin." },
-  23: { titel: "Tag 23", text: "Hier kommt dein Text für den 23. Dezember hin." },
+  13: { titel: "Tag 13", text: "Etwas womit du deine schönen Erinnerungen festhalten kannst." }, //Etwas womit du deine schönen Erinnerungen festhalten kannst //Aufsteller
+  14: { titel: "Tag 14", text: "Weil eins nicht genug ist." }, //Buch Hardcover
+  15: { titel: "Tag 15", text: "💅🏻💅🏻💅🏻." }, //anderen beiden Gesichtsmasken
+  16: { titel: "Tag 16", text: "Die Sekte." }, //Zerup
+  17: { titel: "Tag 17", text: "Heute etwas, was du eigentlich täglich benutzt nur in einer anderen Ausführung." }, //ZINK SPRAY
+  18: { titel: "Tag 18", text: "Spielspaß (Damit du mal Roter König checkst)." }, //CABO
+  19: { titel: "Tag 19", text: "Heute etwas, was für mein organisiertes Mädchen A&O ist." }, //Kalender
+  20: { titel: "Tag 20", text: "Damit du für das gestrige auch was eintragen kannst. (Ich hoffe du hast es noch nicht)" }, //Stift
+  21: { titel: "Tag 21", text: "nom nom nom." }, //Schoki Himberren
+  22: { titel: "Tag 22", text: "Ich hoffe er schmeckt." }, //CHAI
+  23: { titel: "Tag 23", text: "Zum Stressabbau." }, //Dumplings - ka xD
 
   // 🎄 WEIHNACHTEN – dieses Türchen ist besonders hervorgehoben
   24: {
-    titel: "Frohe Weihnachten 🎄",
-    text: `Hier kommt dein Text für Heiligabend hin.
+    titel: "Merry Christmas Mausi 🎄",
+    text: `Unser zweites Weihnachten ^zusammen^!!!
+    Ich hoffe dir gefällt was Santa gebracht hat :) (Emmi ist Santa, also nachfragen xD)
+    Happy to do Christmas & New Years again with you xoxo
 
-Frohe Weihnachten, mein Schatz!`,
+Frohe Weihnachten, meine Mausi!`,
     // bild: "bilder/weihnachten.jpg",
   },
 };
