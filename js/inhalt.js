@@ -44,11 +44,22 @@ const TUERCHEN = {
 
   // 💍 JAHRESTAG – dieses Türchen ist besonders hervorgehoben //maybe SUDOKU + DATE!!!!
   12: {
-    titel: "Happy Jahrestag 💕",
-    text: `Hier kommt dein Text zum Jahrestag hin.
+    titel: "Happy 2 Jahre Prinzessin 💕",
+    text: `Ich würde wahrscheinlich zuerst die Verpackung öffnen und dann hier lesen. :D
 
-Du kannst hier auch mehrere Absätze schreiben,
-einfach mit Enter – weil der Text in Backticks steht.`,
+    Natürlich symbolisch für unsere gemeinsame Zeit und unseren Spielspaß findest du was entsprechendes :3
+    Leni, die Zeit ist irgendwie so schnell vergangen und ich habe "kein Problem" damit - dann verbringen wir noch mehr miteinander :3
+    Ich bin dankbar für das was wir hatten, haben und haben werden. 
+    Ich freue mich auf unseren weiteren gemeinsamen Weg und auch sehr auf die Zeit in der du in Wien bist - Näher beieinander, öfter beieinander. 
+    Das nächste Jahr wir wieder besonders, so wie all unsere Zeit zusammen und ich kanns kaum erwarten.
+    Es wird sicher viele Herausforderungen geben, aber nicht was wir gemeinsam nicht meistern können.
+    Miteinander schaffen wir alles!! <3 
+
+    Leider können wir diesen Tag nicht gemeinsam verbringen, aber dafür erwartet dich im Frühjahr, wenn du in Wien bist, ein "Date weekend",
+    wo wir den ganzen Spaß nachholen. Ich lade dich hiermit zu einem schönen Dinner (Datum tbd.) im romantischen Wien ein.
+    Weitere Infos folgen wenn die Zeit näher rückt 💕.
+    
+    Ich liebe dich mein Schatz und freu mich auf dich xoxoxoxooxoxoxoxoxo 💕`,
     // bild: "bilder/jahrestag.jpg",
   },
 
@@ -68,10 +79,12 @@ einfach mit Enter – weil der Text in Backticks steht.`,
   24: {
     titel: "Merry Christmas Mausi 🎄",
     text: `Unser zweites Weihnachten ^zusammen^!!!
-    Ich hoffe dir gefällt was Santa gebracht hat :) (Emmi ist Santa, also nachfragen xD (25.))
+    Ich hoffe dir gefällt was Santa gebracht hat :) (Emmi ist Santa, also nachfragen xD)
     Happy to do Christmas & New Years again with you xoxo
 
-Frohe Weihnachten, meine Mausi!`,
+Frohe Weihnachten, meine Mausi!
+
+(ich glaube ich hab die Nummerierung verkackt :o)`,
     // bild: "bilder/weihnachten.jpg",
   },
 };
